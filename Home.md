@@ -14,17 +14,17 @@ Remind_Me is a Evernote clone..... (more to come)
 
 
 
-# [User Stories and Acceptance Criteria](https://github.com/)
+# [User Stories and Acceptance Criteria](https://github.com/JSchutza/Remind_Me/wiki/User-Stories)
   * List of user stories for each feature and their respective acceptance criteria.
 
 
-# [Database Schema](https://github.com/)
+# [Database Schema](https://github.com/JSchutza/Remind_Me/wiki/Database-Schema)
   * Schema here
 
 
-# [API Documentation](https://github.com/)
+# [API Documentation](https://github.com/JSchutza/Remind_Me/wiki/API-Documentation)
   * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend.
 
 
-# [Frontend Routes](https://github.com/)
+# [Frontend Routes](https://github.com/JSchutza/Remind_Me/wiki/Frontend-Routes)
   * Routes that return an HTML page that the user can interact with.
