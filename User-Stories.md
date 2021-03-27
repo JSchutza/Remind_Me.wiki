@@ -1,21 +1,21 @@
 ----------
 # Sign up
- As an unauthorized user, I want to be able to sign up for the website via a sign up form, so that I can access Median.
+ As an unauthorized user, I want to be able to sign up for the website via a sign up form, so that I can access Remind_Me.
 
  * ## Questions
 * Will the user enter a username and an email address to sign up?
-  - Yes a user will login with an email but will be displayed by a their first name and last initial.
+  - Yes a user will login with an username. 
 
 * Will we confirm their password during sign up?
   - Yes the user will be prompted to confirm their password
 
 * What routes should we use for sign up?
-  - We will use /register for the route
+  - We will use /signup for the route
 
 * Where should the user be redirected after sign up?
-  - User will be redirected to their the "all feed"
+  - User will be redirected to their profile page 
 
-* What happens if the user with the email already exists?
+* What happens if there is a user with the same username they used to sign up?
   - An error will be displayed to the user and they will be prompted to try again
 
 * What happens if the user enters the wrong password confirmation?
@@ -24,18 +24,18 @@
 
 * ## Acceptance Criteria
 
-* Given that I'm a user who has not signed up yet and when I'm on the / route
-  - Then there will be a sign in form with an email, and password field and a "login" button to submit the form.  If the user is not signed up they will be redirected to the /register route and their email/password will be auto populated into the form
+* Given that I'm a user who has not signed up yet and when I'm on the /signup route
+  - Then there will be a sign in form with an username, email and password field and a "signup" button to submit the form.
 
 * When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
   - Then at the top of the form, I will see a red message that tells the user that the password must be at least 6 characters long.
 
 
-* When I try to fill out the form with a valid email,first name, last name and password and press Enter or press the "Sign Up" button
-  - Then I will be redirected to the "all feed".
+* When I try to fill out the form with a valid username, email, password, and press Enter or press the "Sign Up" button
+  - Then I will be redirected to the new users profile page.
 
 * Given that I am a user that just signed up when I refresh the homepage at the / route
-  - Then I will still be logged in and it will redirect to the feed.
+  - Then I will still be logged in and it will redirect to the users profile page.
 
 --------
 # Login
@@ -43,14 +43,14 @@
  * ## Questions
 
 * Will the user enter a username or an email address to login?
-  - User will login via email and password
+  - User will login via username and password
 
 
 * What routes should we use for login?
   - User will login via /login `POST` route
 
 * Where should the user be redirected after login?
-  - User will be redirected to their /${user}-feed
+  - User will be redirected to their /profile 
 
 * Will we allow OAuth authentication via a third party?
   - Not yet -- maybe in a future story.
@@ -61,34 +61,34 @@
 * What happens if the user enters the wrong password?
    - Asynchronously Display the message "Invalid Login, please try again."
 
-* What happens if the user enters the wrong email address?
+* What happens if the user enters the wrong username?
    - Asynchronously Display the message "Invalid Login, please try again."
 
-* Can a use reset their password?
+* Can a user reset their password?
    - Not yet -- will be implemented in future release
 
 * Should logging in use session-based or use token-based authentication?
-   - We will use session-based auth for now
+   - I will be using token based authentication 
 
 
  * ## Acceptance Criteria
 
 * Given that I'm a logged-out user and when I'm on the /login route
-   - Then there will be a login form with an email and password field and a "Login" button to submit the form.
+   - Then there will be a login form with an username and password field and a "Login" button to submit the form.
 
-* When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+* When I try to fill out the form with an invalid username and password combination and press Enter or press the "Login" button
    - Then at the top of the form, I will see a red message "Invalid Login, please try again."
 
-* When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+* When I try to fill out the form with an username that doesn't exist in the system and press Enter or press the "Login" button
   - Then at the top of the form, I will see a red message "Invalid Login, please try again."
 
-* When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
-  - Then I will be redirected to my feed page at the /feed route.
+* When I try to fill out the form with a valid username and password and press press Enter or press the "Login" button
+  - Then I will be redirected to my profile page at the /profile route.
 
 * Given that I am a logged-in user when I refresh the homepage at the / route
   - Then I will still be logged in
 
-* Given that I am a logged-out user when I try to navigate to the feed at the /feed route
+* Given that I am a logged-out user when I try to navigate to the profile page at the /profile route
   - Then I will be redirected to the '/' login route
 
 -----------
@@ -111,3 +111,5 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
  * Then I will be redirected to the log in page as a logged out user
 
 ------------
+
+`more to come`
