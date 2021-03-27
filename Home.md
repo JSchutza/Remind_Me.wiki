@@ -5,7 +5,7 @@
 Remind_Me is a Evernote clone..... (more to come)
 
 
-# [Feature List](https://github.com/)
+# [Feature List](https://github.com/JSchutza/Remind_Me/wiki/MVP-Feature-List)
 
   * Features for the minimum viable product include:
     - Hosting on Heroku
