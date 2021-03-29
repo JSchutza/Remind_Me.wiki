@@ -31,10 +31,10 @@
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-| due_date| varchar(45)   | not null              |
-| title| email(100)    | not null, unique      |
-| content| varbinary(255)| not null              |
-notebook_id
+| due_date       | date          | allowNull: true       |
+| title          | string(100)   | not null              |
+| content        | text          | allowNull: true       |
+|notebook_id     | int           | not null, FK          |
 
 -----------------------------------------------------------
 
@@ -43,9 +43,9 @@ notebook_id
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-| name| varchar(45)   | not null              |
-| creator_id| email(100)    | not null, unique      |
-| note_id| varbinary(255)| not null              |
+| name           | string(100)   | not null, unique      |                         
+| creator_id     | int           | not null, FK          |
+| note_id        | int           | not null, FK          |
 
 
 -----------------------------------------------------------
