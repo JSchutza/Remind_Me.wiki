@@ -5,7 +5,7 @@
 
 - You must first create an image tag to be able to push to the GCP Container Registry. 
      Use the following command to do so.
-`docker tag 2bba0efad4c0 us.gcr.io/tapit-development-7f863/tapit-service:latest`
+`docker tag 59b53ff85a4c us.gcr.io/remind-me-25014/remindme-service:latest`
     Make sure to change the image id after 'tag' to your most recent docker image on your local machine.
  
 - You will need to authenticate with your personal service account in GCP. 
