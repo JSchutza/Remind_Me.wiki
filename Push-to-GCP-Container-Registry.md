@@ -16,10 +16,10 @@
 `Get-Content docker_push_service_account.json | docker login -u _json_key --password-stdin https://us.gcr.io`
  
 - To push your latest local docker image use the following command
-`docker push us.gcr.io/tapit-development-7f863/tapit-service:latest`
+`docker push us.gcr.io/remind-me-25014/remindme-service:latest`
 
 - To pull an image from the registry use the following command
-`docker pull us.gcr.io/tapit-development-7f863/tapit-service:latest`
+`docker pull us.gcr.io/remind-me-25014/remindme-service:latest`
 
 - To check the images from the registry use the following command
-`gcloud container images list-tags us.gcr.io/tapit-development-7f863/tapit-service`
+`gcloud container images list-tags us.gcr.io/remind-me-25014/remindme-service:latest`
